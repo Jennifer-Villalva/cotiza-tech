@@ -1,0 +1,418 @@
+:root {
+  font-family: 'Segoe UI', Arial, sans-serif;
+
+  --azul-principal: #1464D2;
+  --azul-oscuro: #103B80;
+  --azul-titulo: #263F5B;
+  --fondo: #F3F6FB;
+  --blanco: #FFFFFF;
+  --texto: #26364D;
+  --gris: #64748B;
+  --borde: #DCE5F0;
+  --verde: #15966A;
+  --rojo: #DC3545;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* 2. ENCABEZADO SUPERIOR */
+
+.navbar {
+  background: var(--azul-principal) !important;
+  padding: 17px 0;
+  box-shadow: 0 4px 12px rgba(16, 43, 80, 0.15);
+}
+
+.navbar .container {
+  max-width: 1200px;
+}
+
+.navbar-brand {
+  color: white !important;
+  font-size: 25px;
+  font-weight: 800 !important;
+  letter-spacing: 1px;
+}
+
+.navbar span {
+  color: white !important;
+  font-size: 14px;
+}
+
+/* 3. TÍTULO PRINCIPAL */
+
+header.container.py-4 {
+  background: var(--azul-titulo) !important;
+  color: white !important;
+  max-width: 1152px;
+  width: calc(100% - 48px);
+  margin: 25px auto 32px !important;
+  padding: 38px 32px !important;
+  border-radius: 16px;
+  box-shadow: 0 7px 20px rgba(20, 45, 75, 0.13);
+}
+
+header.container.py-4 h1 {
+  color: white !important;
+  font-weight: 800;
+  margin-bottom: 12px;
+  font-size: clamp(25px, 4vw, 36px);
+}
+
+header.container.py-4 p {
+  color: #DCE6F2 !important;
+  margin-bottom: 0;
+  font-size: 16px;
+}
+
+/* 4. CONTENEDOR PRINCIPAL */
+
+main.container {
+  max-width: 1200px;
+  padding-top: 10px;
+  padding-bottom: 35px;
+}
+
+main h2 {
+  color: var(--azul-titulo);
+  font-weight: 750;
+}
+
+/* 5. BUSCADOR */
+
+#busqueda {
+  min-height: 48px;
+  border: 1px solid var(--borde) !important;
+  border-radius: 10px !important;
+  background: white;
+  padding: 11px 15px;
+}
+
+#busqueda:focus {
+  border-color: var(--azul-principal) !important;
+  box-shadow: 0 0 0 3px rgba(20, 100, 210, 0.13) !important;
+}
+
+/* 6. FILTROS */
+
+#filtros {
+  margin-bottom: 24px !important;
+}
+
+#filtros .btn {
+  border-radius: 8px !important;
+  padding: 9px 14px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: var(--azul-principal) !important;
+  border-color: var(--azul-principal) !important;
+  color: white !important;
+}
+
+.btn-primary:hover {
+  background: var(--azul-oscuro) !important;
+  border-color: var(--azul-oscuro) !important;
+}
+
+.btn-outline-primary {
+  color: var(--azul-principal) !important;
+  border-color: var(--azul-principal) !important;
+}
+
+.btn-outline-primary:hover {
+  background: var(--azul-principal) !important;
+  color: white !important;
+}
+
+/* 7. TARJETAS DE SERVICIOS */
+
+.servicio-card {
+  background: white;
+  border: 1px solid var(--borde) !important;
+  border-radius: 15px !important;
+  overflow: hidden;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.servicio-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(30, 60, 100, 0.12) !important;
+}
+
+.servicio-card .card-body {
+  padding: 21px;
+}
+
+.servicio-card h3 {
+  color: var(--azul-titulo);
+  font-size: 17px;
+  font-weight: 700;
+  margin-top: 9px;
+}
+
+.servicio-card p {
+  color: var(--gris) !important;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.servicio-card .badge {
+  background: #EAF2FF !important;
+  color: var(--azul-oscuro) !important;
+  border-radius: 7px;
+  padding: 7px 10px;
+}
+
+.servicio-card strong {
+  color: var(--azul-principal) !important;
+  font-size: 18px;
+}
+
+/* 8. PANEL DE COTIZACIÓN */
+
+main .col-lg-5 > .card {
+  background: white;
+  border: 1px solid var(--borde) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 6px 22px rgba(30, 60, 100, 0.08) !important;
+}
+
+main .col-lg-5 .card-body {
+  padding: 25px !important;
+}
+
+main .col-lg-5 h2 {
+  color: var(--azul-titulo);
+  font-size: 23px;
+  font-weight: 800;
+}
+
+/* 9. CARRITO */
+
+#carrito {
+  margin-top: 15px;
+}
+
+#carrito .border-bottom {
+  border-color: var(--borde) !important;
+}
+
+#carrito .fw-semibold {
+  color: var(--azul-titulo);
+}
+
+#carrito .cantidad {
+  border-radius: 8px !important;
+}
+
+#carrito .eliminar {
+  border-radius: 8px !important;
+}
+
+#carrito .alert {
+  border-radius: 10px;
+}
+
+/* 10. FORMULARIOS */
+
+.form-control,
+.form-select {
+  border: 1px solid var(--borde) !important;
+  border-radius: 9px !important;
+  padding: 10px 13px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--azul-principal) !important;
+  box-shadow: 0 0 0 3px rgba(20, 100, 210, 0.12) !important;
+}
+
+.form-label {
+  color: var(--azul-titulo);
+  font-weight: 650;
+}
+
+/* 11. SERVICIO URGENTE */
+
+.form-check {
+  background: #F3F6FB;
+  border-radius: 10px;
+  padding: 13px 13px 13px 38px;
+}
+
+.form-check-label {
+  color: var(--azul-titulo);
+  font-weight: 600;
+}
+
+.form-check-input:checked {
+  background-color: var(--azul-principal);
+  border-color: var(--azul-principal);
+}
+
+/* 12. RESUMEN DE TOTALES */
+
+#totales {
+  background: #EAF2FF;
+  border: 1px solid #D5E3F5;
+  border-radius: 12px;
+  padding: 17px;
+  margin-top: 15px;
+}
+
+#totales .d-flex {
+  gap: 10px;
+}
+
+#totales .text-success {
+  color: var(--verde) !important;
+}
+
+#totales .fs-4 {
+  color: var(--azul-titulo);
+  font-size: 21px !important;
+}
+
+#totales .text-primary {
+  color: var(--azul-principal) !important;
+}
+
+/* 13. BOTONES DE ACCIÓN */
+
+#copiar,
+#imprimir,
+#limpiar {
+  border-radius: 9px !important;
+  padding: 11px;
+  font-weight: 650;
+  transition: 0.2s ease;
+}
+
+#copiar:hover,
+#imprimir:hover,
+#limpiar:hover {
+  transform: translateY(-2px);
+}
+
+/* 14. ALERTAS */
+
+#mensaje .alert {
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* 15. PIE DE PÁGINA */
+
+footer {
+  background: var(--azul-oscuro) !important;
+  color: white !important;
+  padding: 24px 15px !important;
+  margin-top: 35px;
+}
+
+footer p {
+  color: #E2EBFA !important;
+  margin: 0;
+}
+
+/* 16. ACCESIBILIDAD */
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #7DA8FF;
+  outline-offset: 3px;
+}
+
+/* 17. RESPONSIVE */
+
+@media (max-width: 991px) {
+  header.container.py-4 {
+    width: calc(100% - 30px);
+    padding: 30px 22px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  main.container {
+    padding: 14px;
+  }
+
+  .navbar {
+    padding: 14px 0;
+  }
+
+  .navbar-brand {
+    font-size: 21px;
+  }
+
+  header.container.py-4 {
+    width: calc(100% - 24px);
+    margin: 18px auto 24px !important;
+    padding: 27px 20px !important;
+  }
+
+  header.container.py-4 h1 {
+    font-size: 25px;
+  }
+
+  .servicio-card .card-body {
+    padding: 17px;
+  }
+
+  main .col-lg-5 .card-body {
+    padding: 18px !important;
+  }
+}
+
+/* 18. IMPRESIÓN */
+
+@media print {
+  body {
+    background: white !important;
+  }
+
+  .navbar,
+  header.container.py-4,
+  main .col-lg-7,
+  footer,
+  #copiar,
+  #imprimir,
+  #limpiar,
+  #mensaje {
+    display: none !important;
+  }
+
+  main.container {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  main .col-lg-5 {
+    width: 100%;
+  }
+
+  main .col-lg-5 > .card {
+    border: none !important;
+    box-shadow: none !important;
+  }
+}
